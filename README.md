@@ -2,7 +2,7 @@
 
 ### Olá, eu sou o João. 
 
-
+[![banner.gif](https://i.postimg.cc/ZqQTC4L6/banner.gif)](https://postimg.cc/d78MfMp0)
 
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
