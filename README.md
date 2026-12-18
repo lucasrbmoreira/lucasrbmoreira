@@ -1,9 +1,8 @@
-## Hi there 👋
+## Seja bem-vindo ao meu repositório de portfólio! 👋
 
-<!--
-**lucasrbmoreira/lucasrbmoreira** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Olá, eu sou o João. 
 
-Here are some ideas to get you started:
+
 
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
