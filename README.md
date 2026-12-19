@@ -1,7 +1,7 @@
 ## Seja bem-vindo ao meu repositório de portfólio! 👋
 
 
-<img width="600" heigh="600" alt="banner" src="https://github.com/user-attachments/assets/c910155f-3823-4410-882f-70642561ed95" /> 
+<img width="800" heigh="600" alt="banner" src="https://github.com/user-attachments/assets/c910155f-3823-4410-882f-70642561ed95" /> 
 
 ## 😸 Olá, eu sou o João! <br>
 #### 💬 Desenvolvedor em formação. Sou graduando em análise e desenvolvimento de sistemas pela Faculdade CDL, com foco em aprendizado e tecnologias para front-end. 
