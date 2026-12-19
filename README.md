@@ -2,7 +2,7 @@
 
 ### Olá, eu sou o João. 
 
-<img width="2008" height="1040" alt="banner" src="https://github.com/user-attachments/assets/c910155f-3823-4410-882f-70642561ed95" />
+<img width="100%" alt="banner" src="https://github.com/user-attachments/assets/c910155f-3823-4410-882f-70642561ed95" />
 
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
